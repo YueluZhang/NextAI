@@ -39,6 +39,7 @@ Next AI enables users to upload PDF documents and interact with them through a c
 
 ## 📁 Project Structure
 
+```
 NextAI/
 ├── public/        # Static assets
 ├── server/        # Express backend + LangChain RAG pipeline
@@ -47,6 +48,7 @@ NextAI/
 ├── .gitignore
 ├── package.json
 └── README.md
+```
 
 ---
 
